@@ -1,0 +1,122 @@
+# scientific-figure-design — matplotlib style
+# Encodes the numeric hard rules. Load with:
+#     plt.style.use("<skill>/assets/style.mplstyle")
+# Figure width and height are NOT set here: they depend on the target
+# journal and must be passed explicitly to plt.subplots(figsize=...).
+# Use palette.FIGWIDTH_MM and palette.mm_to_inch() for that.
+
+# --- Typography -------------------------------------------------------
+font.family:          sans-serif
+font.sans-serif:      Arial, Helvetica, DejaVu Sans
+font.size:            7
+
+axes.labelsize:       8
+axes.titlesize:       8
+legend.fontsize:      8
+xtick.labelsize:      7
+ytick.labelsize:      7
+figure.titlesize:     9
+figure.labelsize:     8
+
+mathtext.fontset:     dejavusans
+mathtext.default:     regular
+
+# --- Spines -----------------------------------------------------------
+axes.linewidth:       0.6
+axes.spines.top:      True
+axes.spines.right:    True
+axes.spines.bottom:   True
+axes.spines.left:     True
+axes.edgecolor:       black
+
+# --- Grid -------------------------------------------------------------
+axes.grid:            True
+axes.grid.which:      major
+axes.axisbelow:       True
+grid.linewidth:       0.3
+grid.color:           b0b0b0
+grid.linestyle:       -
+grid.alpha:           1.0
+
+# --- Ticks ------------------------------------------------------------
+xtick.minor.visible:  True
+ytick.minor.visible:  True
+xtick.direction:      out
+ytick.direction:      out
+xtick.major.width:    0.6
+ytick.major.width:    0.6
+xtick.minor.width:    0.4
+ytick.minor.width:    0.4
+xtick.major.size:     3.0
+ytick.major.size:     3.0
+xtick.minor.size:     1.8
+ytick.minor.size:     1.8
+
+# --- Lines and markers ------------------------------------------------
+# Nothing thinner than 0.3 pt anywhere.
+lines.linewidth:      1.0
+lines.markersize:     3.0
+lines.markeredgewidth: 0.5
+patch.linewidth:      0.5
+hatch.linewidth:      0.5
+boxplot.boxprops.linewidth:     0.6
+boxplot.whiskerprops.linewidth: 0.6
+boxplot.capprops.linewidth:     0.6
+boxplot.medianprops.linewidth:  0.8
+boxplot.flierprops.markersize:  2.5
+errorbar.capsize:     2.0
+
+# --- Legend -----------------------------------------------------------
+# Legend lives inside the canvas. Frame kept light so it does not
+# compete with the data.
+legend.frameon:       True
+legend.framealpha:    1.0
+legend.edgecolor:     b0b0b0
+legend.facecolor:     white
+legend.fancybox:      False
+legend.borderpad:     0.4
+legend.labelspacing:  0.35
+legend.handlelength:  1.6
+legend.handletextpad: 0.5
+legend.columnspacing: 1.0
+
+# --- Figure and saving ------------------------------------------------
+figure.facecolor:     white
+figure.edgecolor:     white
+# figure.dpi MUST equal savefig.dpi. Matplotlib's tick locator decides how
+# many ticks fit by measuring the axes in PIXELS, so rendering at one dpi and
+# saving at another re-runs the locator and can produce a different number of
+# ticks in the saved file than in the figure you inspected — typically
+# overlapping decimal labels. Keeping them equal makes what you validate
+# equal what you ship. Never pass dpi= to savefig; this value already applies.
+figure.dpi:           600
+savefig.dpi:          600
+savefig.facecolor:    white
+savefig.edgecolor:    white
+savefig.transparent:  False
+
+# CRITICAL: savefig.bbox must stay 'standard', NOT 'tight'.
+# bbox='tight' crops the canvas to the drawn content, so the saved file is
+# narrower than the figsize you specified — a 90 mm Elsevier figure comes
+# out at ~80 mm and silently fails the journal spec. Keep the canvas fixed
+# and let constrained_layout fit the elements inside it instead.
+savefig.bbox:         standard
+
+# constrained_layout keeps ~2 mm (0.0787 in) clear between the outermost
+# element and the canvas edge, without changing the canvas size.
+figure.constrained_layout.use:    True
+figure.constrained_layout.w_pad:  0.0787
+figure.constrained_layout.h_pad:  0.0787
+figure.constrained_layout.wspace: 0.04
+figure.constrained_layout.hspace: 0.04
+
+# Keep text as text in vector output so typesetters can check fonts.
+pdf.fonttype:         42
+ps.fonttype:          42
+svg.fonttype:         none
+
+# --- Default colour cycle --------------------------------------------
+# The CVD-safe Leiden ordering: teal, orange, navy, purple, warm grey.
+# Beyond 4 categories switch palettes via palette.get_categorical(n) —
+# this cycle is a floor, not permission to use all five freely.
+axes.prop_cycle: cycler('color', ['007679', 'BE4500', '001158', '6433AB', '524F47'])

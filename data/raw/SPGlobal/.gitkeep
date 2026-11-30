@@ -1,0 +1,13 @@
+# This directory holds raw SPGlobal ore-grade export files (.xls).
+# The files are not tracked in git (proprietary data — contact S&P Global for access).
+# Expected files:
+#   SPGlobal_Export_ore_grade_cobalt.xls
+#   SPGlobal_Export_ore_grade_copper.xls
+#   SPGlobal_Export_ore_grade_gold.xls
+#   SPGlobal_Export_ore_grade_iron.xls
+#   SPGlobal_Export_ore_grade_lead.xls
+#   SPGlobal_Export_ore_grade_lithium.xls
+#   SPGlobal_Export_ore_grade_manganese.xls
+#   SPGlobal_Export_ore_grade_nickel.xls
+#   SPGlobal_Export_ore_grade_platinum.xls
+#   SPGlobal_Export_ore_grade_zinc.xls

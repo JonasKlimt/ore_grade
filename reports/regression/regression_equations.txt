@@ -1,0 +1,63 @@
+Power-law regressions: ore grade (%) vs three x-variables
+Data from 1996 onwards. y = annual production-weighted ore grade.
+
+--- cobalt ---
+  x = year                           ore grade = 0 × t^155.3  (R^2=nan, n=35, form=a*X^b)
+  x = USGS annual production         ore grade = 0.7423 × P^0.09083 + -1.827  (R^2=0.6107, n=30, form=a*X^b + c)
+  x = cumulative production          ore grade = 0.001277 × X^0.4068 + -0.06767  (R^2=0.6279, n=30, form=a*X^b + c)
+  x = annual mean closing price      ore grade = 143.1 × price^0.0003536 + -143.3  (R^2=0.0270, n=16, form=a*X^b + c)
+
+--- copper ---
+  x = year                           ore grade = 1.119e+78 × t^-23.62  (R^2=0.9185, n=35, form=a*X^b)
+  x = USGS annual production         ore grade = 6.882e+07 × P^-1.138 + 0.6676  (R^2=0.8820, n=30, form=a*X^b + c)
+  x = cumulative production          ore grade = 1178 × X^-9.296e-05 + -1175  (R^2=0.8463, n=30, form=a*X^b + c)
+  x = annual mean closing price      ore grade = 5.926 × price^-0.2432 + 0.3223  (R^2=0.7053, n=35, form=a*X^b + c)
+
+--- gold ---
+  x = year                           ore grade = 2.281e+202 × t^-62.3  (R^2=0.6877, n=35, form=a*X^b)
+  x = USGS annual production         ore grade = 0.08187 × P^-0.009277 + -0.07569  (R^2=0.6173, n=30, form=a*X^b + c)
+  x = cumulative production          ore grade = 1.327 × X^-7.574e-05 + -1.326  (R^2=0.6373, n=30, form=a*X^b + c)
+  x = annual mean closing price      ore grade = 0.1198 × price^-1.015 + 0.0002138  (R^2=0.6225, n=35, form=a*X^b + c)
+
+--- iron ---
+  x = year                           ore grade = 8.138e+68 × t^-20.41  (R^2=0.1894, n=26, form=a*X^b)
+  x = USGS annual production         ore grade = 1.01e+04 × P^-0.0008123 + -9896  (R^2=0.2079, n=26, form=a*X^b + c)
+  x = cumulative production          ore grade = 570 × X^-0.008306 + -435.8  (R^2=0.2297, n=26, form=a*X^b + c)
+  x = annual mean closing price      no fit
+
+--- lead ---
+  x = year                           ore grade = 3.047e+142 × t^-42.97  (R^2=0.8074, n=35, form=a*X^b)
+  x = USGS annual production         ore grade = 2.525e+08 × P^-1.201 + 0.5624  (R^2=0.8227, n=30, form=a*X^b + c)
+  x = cumulative production          ore grade = 8304 × X^-9.164e-05 + -8287  (R^2=0.6773, n=30, form=a*X^b + c)
+  x = annual mean closing price      ore grade = 4309 × price^-0.0003043 + -4296  (R^2=0.8139, n=33, form=a*X^b + c)
+
+--- lithium ---
+  x = year                           ore grade = 1.736e-91 × t^27.49  (R^2=0.1049, n=29, form=a*X^b)
+  x = USGS annual production         ore grade = 0.0004135 × P^0.581 + 0.9613  (R^2=0.0861, n=27, form=a*X^b + c)
+  x = cumulative production          ore grade = 0.002337 × X^0.4044 + 0.7662  (R^2=0.1225, n=27, form=a*X^b + c)
+  x = annual mean closing price      no fit
+
+--- manganese ---
+  x = year                           ore grade = 1.924e+72 × t^-21.43  (R^2=0.0658, n=17, form=a*X^b)
+  x = USGS annual production         ore grade = 5.473e+37 × P^-5.402 + 32.17  (R^2=0.0832, n=17, form=a*X^b + c)
+  x = cumulative production          ore grade = 1.632e+12 × X^-1.554 + 32.07  (R^2=0.1992, n=17, form=a*X^b + c)
+  x = annual mean closing price      no fit
+
+--- nickel ---
+  x = year                           ore grade = 1.348e+62 × t^-18.75  (R^2=0.7690, n=35, form=a*X^b)
+  x = USGS annual production         ore grade = 1188 × P^-0.0003373 + -1181  (R^2=0.8876, n=30, form=a*X^b + c)
+  x = cumulative production          ore grade = 2072 × X^-6.039e-05 + -2068  (R^2=0.6086, n=30, form=a*X^b + c)
+  x = annual mean closing price      ore grade = 74.77 × price^-0.5802 + 1.24  (R^2=0.4078, n=33, form=a*X^b + c)
+
+--- platinum ---
+  x = year                           ore grade = 2.776e+08 × t^-3.681  (R^2=0.0093, n=35, form=a*X^b)
+  x = USGS annual production         ore grade = 4.483e+24 × P^-13.38 + 0.0001972  (R^2=0.1676, n=30, form=a*X^b + c)
+  x = cumulative production          ore grade = 0.4506 × X^-6.719e-05 + -0.4502  (R^2=0.5050, n=30, form=a*X^b + c)
+  x = annual mean closing price      ore grade = 0.04777 × price^-0.000239 + -0.0475  (R^2=0.0134, n=35, form=a*X^b + c)
+
+--- zinc ---
+  x = year                           ore grade = 3.751e+113 × t^-34.12  (R^2=0.7844, n=35, form=a*X^b)
+  x = USGS annual production         ore grade = 8276 × P^-0.0007008 + -8175  (R^2=0.6596, n=30, form=a*X^b + c)
+  x = cumulative production          ore grade = 1.67e+04 × X^-7.205e-05 + -1.667e+04  (R^2=0.6761, n=30, form=a*X^b + c)
+  x = annual mean closing price      ore grade = 102.7 × price^-0.03026 + -74.66  (R^2=0.6518, n=35, form=a*X^b + c)
+
