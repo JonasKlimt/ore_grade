@@ -4,7 +4,7 @@ This repository implements a data pipeline that compiles, cleans and analyses or
 
 > [!NOTE] 
 > This analysis is part of the publication:
-> (TBD.)
+> {PLACEHOLDER]
 
 ---
 
