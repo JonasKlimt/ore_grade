@@ -10,7 +10,12 @@ data/raw/SPGlobal/*.xlsx
 data/processed/
 
 # Aggregated S&P Global tables underlying the figures — not redistributable
-reports/tables/
+# (exception: the scenario projection tables, 2020-2050, are tracked)
+reports/tables/*
+!reports/tables/scenario_production_ore_grade.csv
+!reports/tables/scenario_production_ore_grade.xlsx
+!reports/tables/scenario_production_ore_grade_average.csv
+!reports/tables/scenario_production_ore_grade_average.xlsx
 
 # ---------------------------------------------------------------------------
 # Python build / cache
